@@ -5,7 +5,7 @@ $salom = ["salom", "alik"];
 for ($x = 0; $x < count($salom); $x++) {
     echo $salom[$x];
 }
-
+ 
 // 2-for
 $alik = ["Abdulatif", 20];
 for ($x = 0; $x < count($alik); $x++) {
