@@ -1,27 +1,33 @@
-<?php 
+<?php
+
 // 1-for
 $salom = ["salom", "alik"];
-for ($x=0;$x <= count($salom)-1;$x++){
+for ($x = 0; $x < count($salom); $x++) {
     echo $salom[$x];
 }
+
 // 2-for
-$alik = ["ism" => "Abdulatif", "yosh" => 20];
-for ($x=0;$x <= count($alik)-1;$x++){
+$alik = ["Abdulatif", 20];
+for ($x = 0; $x < count($alik); $x++) {
     echo $alik[$x];
 }
+
 // 3-for
 $ism = ["Abdulatif", "Ali"];
-for ($x=0;$x <= count($ism)-1;$x++){
+for ($x = 0; $x < count($ism); $x++) {
     echo $ism[$x];
 }
+
 // 4-for
-$yosh = ["20", "30"];
-for ($x=0;$x <= count($yosh)-1;$x++){
+$yosh = [20, 30];
+for ($x = 0; $x < count($yosh); $x++) {
     echo $yosh[$x];
 }
+
 // 5-for
-$ism = array("username" => "Abdulatif", "age" => 20);
-for ($x=0;$x <= count($ism)-1;$x++){
-    echo $ism[$x];
+$user = ["Abdulatif", 20];
+for ($x = 0; $x < count($user); $x++) {
+    echo $user[$x];
 }
+
 ?>
